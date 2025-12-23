@@ -28,8 +28,8 @@ export default function FamilyXmasPage() {
 
   // Mensagens especiais para cada membro da família
   const familyMessages = [
-    { name: 'Diego', message: 'Obrigado por ser nosso herói e exemplo de força!' },
-    { name: 'Glaucia', message: 'Seu amor e carinho tornam nossa casa um lar!' },
+    { name: 'Pai', message: 'Obrigado por ser nosso herói e exemplo de força!' },
+    { name: 'Mae', message: 'Seu amor e carinho tornam nossa casa um lar!' },
     { name: 'Irmãos', message: 'Melhor companheiros de todas as aventuras!' },
     // Adicione mais membros aqui conforme sua família
   ];
