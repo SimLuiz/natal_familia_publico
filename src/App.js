@@ -266,7 +266,7 @@ export default function FamilyXmasPage() {
               ✨ Feliz Ano Novo! ✨
             </h3>
             <p className="text-xl md:text-2xl text-white leading-relaxed">
-              Que 2025 seja repleto de realizações, prosperidade e muita união familiar!
+              Que 2026 seja repleto de realizações, prosperidade e muita união familiar!
               <br />
               Nossos sonhos se tornarão realidade! 🎆
             </p>
